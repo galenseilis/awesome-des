@@ -113,6 +113,7 @@
 | ExtendSim ([Website](https://extendsim.com/)) | Closed source | Multi-method simulation tool that also offers discrete rate and reliability block modelling. |
 | FlexSim ([Website](https://www.flexsim.com/)) | Closed source | 3D discrete event simulation with a drag-and-drop visual modelling interface. |
 | GoldSim ([Website](https://www.goldsim.com/)) | Closed source | Dynamic systems simulation in a Monte Carlo framework, combining system dynamics with discrete event elements. |
+| Machsizer ([Website](https://machsizer.com/)) | Closed source | Browser-based production line design: balances the work into stations, lays the line out on the floor and simulates it as discrete events. Free in-browser line balancing and bottleneck tools at machsizer.com/tools. |
 | NetSim ([Website](https://www.tetcos.com/)) | Closed source | Packet-level network simulator from TETCOS used for networking R&D and teaching. |
 | Simul8 ([Website](https://www.simul8.com/)) | Closed source | Commercial discrete event simulation tool for modelling and analysing business processes. |
 | ProcessMind ([Website](https://processmind.com/)) | Closed source | Browser-based process simulation: mine an event log, model the process in BPMN 2.0, then run discrete event what-if simulations on the real data. |
