@@ -108,6 +108,7 @@
 | SimCpp20 ([GitHub](https://github.com/fschuetz04/simcpp20)) | C++ | Discrete-event simulation in C++20 using coroutines. |
 | AnyLogic ([Website](https://www.anylogic.com/)) | Closed source | Multimethod simulation platform combining discrete event, agent-based and system dynamics modelling. |
 | Arena ([Website](https://www.rockwellautomation.com/en-us/products/software/arena-simulation.html)) | Closed source | Discrete event simulation software from Rockwell Automation, common in manufacturing and healthcare. |
+| Cycletime ([Website](https://cycletime.dev/)) | Closed source | Free, browser-based discrete event simulation: build a process by dragging and connecting nodes on a canvas, run it in the cloud and see throughput, queues and bottlenecks. Nothing to install. |
 | DELMIA ([Website](https://www.3ds.com/products/delmia)) | Closed source | Dassault Systèmes' digital manufacturing and operations simulation suite. |
 | Enterprise Dynamics ([Website](https://www.incontrolsim.com/)) | Closed source | Simulation platform for manufacturing, material handling and logistics, from INCONTROL. |
 | ExtendSim ([Website](https://extendsim.com/)) | Closed source | Multi-method simulation tool that also offers discrete rate and reliability block modelling. |
