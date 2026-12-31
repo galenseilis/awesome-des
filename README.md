@@ -25,6 +25,7 @@
 | [Deadlock in Queueing Networks](http://www.geraintianpalmer.org.uk/2017/12/20/deadlock/) | Explains how deadlock arises in open queueing networks and how Ciw detects it. |
 | [Discrete Event Simulation in Python](https://medium.com/@vitostamatti1995/discrete-event-simulation-in-python-8baf9694948f) | Introductory walkthrough of DES concepts and a first model in Python. |
 | [Discrete Event Simulation using Python SimPy — Building Basic Model](https://medium.com/@lazuardy.almuzaki/discrete-event-simulation-using-python-simpy-building-basic-model-1bb34b691797) | Step-by-step construction of a basic SimPy model. |
+| [How Simulations Reduce the Guesswork in Our Infrastructure Decisions](https://depot.dev/blog/how-simulations-reduce-guesswork) | Models a pool of standby CI machines as a SimPy queue, calibrates it against real job arrivals, and tunes it with Optuna to trade wait time against cost. |
 | [Implementing a D/M/1 Queue in Ciw](https://galenseilis.github.io/blog/posts/python-ciw-d-m-1-queue/) | Simulates a single-server queue with deterministic arrivals and exponential service in Ciw. |
 | [Implementing a G/G/1 Queue in Ciw](https://galenseilis.github.io/blog/posts/python-ciw-g-g-1-queue/) | Simulates a general single-server queue in Ciw, with arrival and service processes to hand. |
 | [Inspection Bias in Queueing Systems](http://www.geraintianpalmer.org.uk/2020/12/18/inspection-queueing/) | Looks at how inspection policy biases the queue statistics you end up measuring. |
